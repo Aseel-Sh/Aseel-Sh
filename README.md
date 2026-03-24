@@ -1,6 +1,6 @@
 # 💫 Hi I am Aseel Shaheen!
 
-🎓 Computer Science student at the University of North Texas (Class of 2026, 4.0 GPA)<br><br>💻 Software & Backend Engineer focused on distributed systems, scalable APIs, and backend architecture<br><br>🔧 Experience building backend services with **Python, C#, FastAPI, and ASP.NET Core**<br><br>🏗 Interested in **distributed systems, backend security, and system architecture** <br><br>🔍 Seeking **Software / Backend Engineering roles for 2026**<br><br>📫 Contact: aseel.sh52@gmail.com
+🎓 Computer Science student at the University of North Texas (Class of 2026, 4.0 GPA)<br><br>💻 Software & Backend Engineer → transitioning into AI Engineering.<br><br>🔧 Experience building backend services with **Python, C#, FastAPI, and ASP.NET Core**<br><br>🏗 Interested in **AI Engineering, distributed systems, backend security, and system architecture** <br><br>🔍 Seeking **AI Engineering / Software Engineering roles for 2026**<br><br>📫 Contact: aseel.sh52@gmail.com
 
 # 🌐 Connect With Me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aseel-shaheen/) 
@@ -16,6 +16,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=for-the-badge&logo=grpc&logoColor=white)
+![Microsoft Agent Framework](https://img.shields.io/badge/Microsoft%20Agent%20Framework-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 ![Angular](https://img.shields.io/badge/angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
