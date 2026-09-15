@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=C1C7CD&center=true&vCenter=true&width=370&height=38&lines=Software%20%26%20AI%20Engineer" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=C1C7CD&center=true&vCenter=true&width=370&height=38&repeat=false&lines=Software%20%26%20AI%20Engineer" alt="Software & AI Engineer" />
 </p>
 
 ### About Me
