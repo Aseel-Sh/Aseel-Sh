@@ -10,7 +10,7 @@
 
 ### About Me
 
-Software Engineer pursuing an MSDS at UT Austin. I do backend, AI, frontend, and whatever else I get curious about. Currently looking for a full-time SWE role.
+Software Engineer pursuing an MSDS at UT Austin. I do backend, AI, frontend, and whatever else I get curious about.
 
 - I'm currently working on **[an incident response agent](https://github.com/Aseel-Sh/incident-response-agent)**
 - I'm currently learning **AI engineering and agent systems**
